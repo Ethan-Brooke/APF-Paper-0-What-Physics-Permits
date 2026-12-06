@@ -1,4 +1,4 @@
-import {capacityExample, shrinkingExample, capacitySvg, shrinkingSvg, capacityMobileSvg, shrinkingMobileSvg, fmt} from './lesson.mjs';
+import {capacityExample, shrinkingExample, capacitySvg, shrinkingSvg, capacityMobileSvg, shrinkingMobileSvg, fmt} from './lesson.mjs?v=2f3cf52d8771';
 const $=id=>document.getElementById(id);
 const controls=[...document.querySelectorAll('[data-interactive]')];
 const mobile=window.matchMedia('(max-width:760px)');
