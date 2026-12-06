@@ -76,7 +76,7 @@ export function capacityMobileSvg(m){
   for(let n=1;n<=max;n++){
     const x=left+(n-1)*w,cost=n*m.floor;
     bars+=`<rect x="${x+1}" y="${y(cost)}" width="${Math.max(1,w-2)}" height="${bottom-y(cost)}" rx="1" fill="${cost<=m.capacity?'#087f82':'#b23e0b'}"/>`;
-    if(n===1||n===m.bound||n===max)bars+=`<text x="${x+w/2}" y="385" text-anchor="middle" class="small">${n}</text>`;
+    if(n===1||(n===m.bound&&max<=20)||n===max)bars+=`<text x="${x+w/2}" y="385" text-anchor="middle" class="small">${n}</text>`;
   }
   return mobileFrame('A uniform floor gives a conditional chain bound',`Capacity ${m.capacity}, floor ${m.floor}. ${m.bound} equal increments fit; the next exceeds capacity. Admission and support novelty assumed.`,`<text x="24" y="33" class="tag">UNIFORM INCREMENTS · EXAMPLE</text><text x="24" y="74" class="value">Every step adds ${fmt(m.floor)} units</text><text x="24" y="109" class="label">Bound: ${m.bound} ${m.bound===1?'addition':'additions'}</text><text x="24" y="134" class="small">Initial cost = 0</text>${bars}<line x1="43" x2="426" y1="${y(m.capacity)}" y2="${y(m.capacity)}" stroke="#012a35" stroke-width="2" stroke-dasharray="5 4"/><text x="54" y="${y(m.capacity)-12}" class="label">Capacity C = ${m.capacity}</text><text x="31" y="369" text-anchor="end" class="small">0</text><text transform="translate(19 270) rotate(-90)" text-anchor="middle" class="small">Cumulative cost</text><text x="225" y="417" text-anchor="middle" class="label">Support-novel additions (assumed)</text><rect x="24" y="443" width="9" height="9" fill="#b23e0b"/><text x="42" y="453" class="small">Orange: next step exceeds the budget.</text>`);
 }
