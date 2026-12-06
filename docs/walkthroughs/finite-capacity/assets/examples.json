@@ -1,0 +1,80 @@
+{
+  "title": "Supplied dimensionless arithmetic examples",
+  "source": "Paper 0 v6.3.2, DOI 10.5281/zenodo.24151240",
+  "units": "dimensionless illustrative cost units; no physical values inferred",
+  "scope": "The chain example assumes every step is admitted and support-novel. It does not establish either property. The shrinking sequence is stipulated additive arithmetic, not an original physical task family.",
+  "uniform": {
+    "capacity": 10,
+    "floor": 1.5,
+    "bound": 6,
+    "steps": [
+      {
+        "n": 0,
+        "cost": 0,
+        "fitsNumericalBudget": true
+      },
+      {
+        "n": 1,
+        "cost": 1.5,
+        "fitsNumericalBudget": true
+      },
+      {
+        "n": 2,
+        "cost": 3,
+        "fitsNumericalBudget": true
+      },
+      {
+        "n": 3,
+        "cost": 4.5,
+        "fitsNumericalBudget": true
+      },
+      {
+        "n": 4,
+        "cost": 6,
+        "fitsNumericalBudget": true
+      },
+      {
+        "n": 5,
+        "cost": 7.5,
+        "fitsNumericalBudget": true
+      },
+      {
+        "n": 6,
+        "cost": 9,
+        "fitsNumericalBudget": true
+      },
+      {
+        "n": 7,
+        "cost": 10.5,
+        "fitsNumericalBudget": false
+      }
+    ]
+  },
+  "shrinking": {
+    "n": 5,
+    "sum": 0.96875,
+    "remainder": 0.03125,
+    "terms": [
+      {
+        "n": 1,
+        "cost": 0.5
+      },
+      {
+        "n": 2,
+        "cost": 0.25
+      },
+      {
+        "n": 3,
+        "cost": 0.125
+      },
+      {
+        "n": 4,
+        "cost": 0.0625
+      },
+      {
+        "n": 5,
+        "cost": 0.03125
+      }
+    ]
+  }
+}

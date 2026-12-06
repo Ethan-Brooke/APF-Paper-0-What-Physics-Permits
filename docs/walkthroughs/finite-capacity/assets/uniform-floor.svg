@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 450" role="img" aria-labelledby="title desc"><title id="title">A uniform floor gives a conditional chain bound</title><desc id="desc">Supplied capacity 10 and floor 1.5. Equal increments fit the numerical budget through 6 additions; addition 7 costs 10.5, above capacity. Physical admission and support novelty are assumed, not tested.</desc><rect width="960" height="450" rx="16" fill="#f6efdd"/><style>text{font-family:'Segoe UI',Arial,sans-serif;fill:#012a35}.label{font-size:17px}.small{font-size:15px;fill:#44535a}.tag{font-size:13px;letter-spacing:1.8px;font-weight:600}.value{font-size:30px;font-weight:600}.rule{stroke:#d3c9b5;stroke-width:1}</style>
+    <text x="36" y="40" class="tag">UNIFORM INCREMENTS · SUPPLIED EXAMPLE</text>
+    <text x="36" y="83" class="value">Every step adds 1.5 units</text>
+    <text x="923" y="42" text-anchor="end" class="small">Initial cost = 0</text>
+    <text x="923" y="80" text-anchor="end" class="value">Bound: 6 additions</text>
+    <line x1="76" x2="902" y1="352" y2="352" class="rule"/>
+    <text x="58" y="357" text-anchor="end" class="small">0</text>
+    <rect x="78" y="321.9248120300752" width="114" height="30.075187969924798" rx="2" fill="#087f82" opacity=".88"/><text x="135" y="378" text-anchor="middle" class="small">1</text><rect x="196" y="291.84962406015035" width="114" height="60.15037593984965" rx="2" fill="#087f82" opacity=".88"/><rect x="314" y="261.77443609022555" width="114" height="90.22556390977445" rx="2" fill="#087f82" opacity=".88"/><rect x="432" y="231.69924812030075" width="114" height="120.30075187969925" rx="2" fill="#087f82" opacity=".88"/><rect x="550" y="201.62406015037593" width="114" height="150.37593984962407" rx="2" fill="#087f82" opacity=".88"/><rect x="668" y="171.5488721804511" width="114" height="180.4511278195489" rx="2" fill="#087f82" opacity=".88"/><text x="725" y="378" text-anchor="middle" class="small">6</text><rect x="786" y="141.4736842105263" width="114" height="210.5263157894737" rx="2" fill="#b23e0b" opacity=".85"/><text x="843" y="378" text-anchor="middle" class="small">7</text>
+    <line x1="68" x2="910" y1="151.4987468671679" y2="151.4987468671679" stroke="#012a35" stroke-width="2" stroke-dasharray="6 5"/>
+    <rect x="84" y="120.49874686716791" width="174" height="26" rx="5" fill="#f6efdd"/>
+    <text x="93" y="139.4987468671679" class="label">Capacity C = 10</text>
+    <text transform="translate(26 250) rotate(-90)" text-anchor="middle" class="small">Cumulative example cost</text>
+    <text x="489" y="414" text-anchor="middle" class="label">Number of support-novel additions (assumed)</text>
+    <rect x="36" y="430" width="9" height="9" fill="#b23e0b"/><text x="53" y="439" class="small">Orange: the next equal increment exceeds the numerical budget.</text></svg>

@@ -1,0 +1,129 @@
+{
+  "title": "What a finite budget actually bounds",
+  "status": "published",
+  "language": "en",
+  "page": "index.html",
+  "sourceEdition": {
+    "title": "What Physics Permits: A Constraint-First Framework for Physics",
+    "version": "6.3.2",
+    "doi": "https://doi.org/10.5281/zenodo.24151240",
+    "sourceLabels": [
+      "sec:A1_motivation",
+      "sec:A1_countermodel",
+      "sec:MD"
+    ]
+  },
+  "relatedCode": {
+    "url": "https://github.com/Ethan-Brooke/APF-Engine/blob/94d08e2b81c98ba974ced447b01f6518074d0141/apf/kappa_int_bounds.py#L476",
+    "scope": "Finite-array named-hypothesis check; not physical coverage or a proof of this interaction."
+  },
+  "sections": [
+    {
+      "id": "the-question",
+      "url": "index.html#the-question"
+    },
+    {
+      "id": "uniform-floor",
+      "url": "index.html#uniform-floor"
+    },
+    {
+      "id": "shrinking-costs",
+      "url": "index.html#shrinking-costs"
+    },
+    {
+      "id": "scope",
+      "url": "index.html#scope"
+    },
+    {
+      "id": "sources",
+      "url": "index.html#sources"
+    }
+  ],
+  "assumptions": [
+    "Fixed context and stated regime",
+    "Admitted adjacent pairs throughout the chain",
+    "Genuine support novelty at each step",
+    "Uniform positive marginal floor at every step",
+    "Affordable final family with finite capacity",
+    "Nonnegative initial joint cost"
+  ],
+  "figures": [
+    {
+      "id": "figure-uniform",
+      "svg": "assets/uniform-floor.svg",
+      "png": "assets/uniform-floor.png",
+      "caption": "A supplied equal-increment example: capacity 10, floor 1.5, initial cost 0. Six additions fit the numerical budget, and the seventh exceeds it.",
+      "scope": "Admission and support novelty are assumed; bound attainment by a physical chain is not established.",
+      "mobileSvg": "assets/uniform-floor-mobile.svg"
+    },
+    {
+      "id": "figure-shrinking",
+      "svg": "assets/shrinking-increments.svg",
+      "png": "assets/shrinking-increments.png",
+      "caption": "The first five positive costs 2^-n sum to 31/32; the remainder to 1 is 1/32. The infinite series has sum 1 and infimum 0.",
+      "scope": "Stipulated additive numerical sequence, not an original physical task family.",
+      "mobileSvg": "assets/shrinking-increments-mobile.svg"
+    }
+  ],
+  "exampleData": "assets/examples.json",
+  "equations": [
+    {
+      "id": "eq-affordability",
+      "tex": "\\kappa_{\\Gamma}(S)\\le C_{\\Gamma}<\\infty",
+      "display": true,
+      "url": "index.html#eq-affordability"
+    },
+    {
+      "id": "eq-marginal-floor",
+      "tex": "\\kappa_{\\Gamma}(S_{j+1})\\ge\\kappa_{\\Gamma}(S_j)+\\varepsilon^*_{\\Gamma}",
+      "display": true,
+      "url": "index.html#eq-marginal-floor"
+    },
+    {
+      "id": "eq-telescoping",
+      "tex": "\\kappa_{\\Gamma}(S_n)\\ge\\kappa_{\\Gamma}(S_0)+n\\varepsilon^*_{\\Gamma}",
+      "display": true,
+      "url": "index.html#eq-telescoping"
+    },
+    {
+      "id": "eq-budget-difference",
+      "tex": "n\\varepsilon^*_{\\Gamma}\\le C_{\\Gamma}-\\kappa_{\\Gamma}(S_0)",
+      "display": true,
+      "url": "index.html#eq-budget-difference"
+    },
+    {
+      "id": "eq-chain-bound",
+      "tex": "n\\le\\left\\lfloor\\frac{C_{\\Gamma}-\\kappa_{\\Gamma}(S_0)}{\\varepsilon^*_{\\Gamma}}\\right\\rfloor\\le\\left\\lfloor\\frac{C_{\\Gamma}}{\\varepsilon^*_{\\Gamma}}\\right\\rfloor",
+      "display": true,
+      "url": "index.html#eq-chain-bound"
+    },
+    {
+      "id": "eq-shrinking-sequence",
+      "tex": "\\frac12,\\quad\\frac14,\\quad\\frac18,\\quad\\frac1{16},\\quad\\ldots",
+      "display": true,
+      "url": "index.html#eq-shrinking-sequence"
+    },
+    {
+      "id": "eq-geometric-sum",
+      "tex": "\\sum_{j=1}^{n}2^{-j}=1-2^{-n}<1",
+      "display": true,
+      "url": "index.html#eq-geometric-sum"
+    },
+    {
+      "id": "eq-no-uniform-floor",
+      "tex": "\\sum_{j=1}^{\\infty}2^{-j}=1,\\qquad\\inf_{j\\ge1}2^{-j}=0",
+      "display": true,
+      "url": "index.html#eq-no-uniform-floor"
+    }
+  ],
+  "texSource": "assets/equations.tex",
+  "accessibility": {
+    "math": "Pre-rendered HTML and MathML, including TeX annotations",
+    "figures": "Static SVG with title and description; HTML alt text and captions",
+    "interaction": "Optional; native labeled range inputs and live text results"
+  },
+  "approvedFooterSha256": "688736f67a24c9f57eff45d209bd6d5a44bcecf2a0ec4a42bb896df1b1594dff",
+  "version": "1.0.0",
+  "url": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/finite-capacity/",
+  "datePublished": "2026-12-06"
+}
