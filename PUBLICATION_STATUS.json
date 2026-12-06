@@ -1,0 +1,15 @@
+{
+  "schema": "apf.publication_status.v1",
+  "updated": "2026-12-06",
+  "published_paper": {
+    "paper": 0,
+    "title": "APF Paper 0 \u2014 What Physics Permits: A Constraint-First Framework for Physics",
+    "version": "6.3.2",
+    "version_doi": "10.5281/zenodo.24151240",
+    "url": "https://admissibilityphysics.com/papers/paper-0/"
+  },
+  "public_catalog": "https://admissibilityphysics.com/corpus.json",
+  "bundled_source_commit": "f73de766d35272c7f36db03c4a8c315bcce63530",
+  "companion_snapshot_status": "historical; publication currency is not code currency",
+  "evidence_scope": "Read published assumptions and exact code before using a claim. Graphs are visualizations, not check execution."
+}
