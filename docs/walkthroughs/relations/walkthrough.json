@@ -1,0 +1,75 @@
+{
+  "title": "Two boats, one held relation",
+  "description": "Common motion, differential motion and physical cost are different questions. The paper’s two-boats example makes the differences visible.",
+  "status": "published",
+  "version": "1.0.0",
+  "url": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/relations/",
+  "isPartOf": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/",
+  "position": 5,
+  "previous": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/realization/",
+  "next": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/regime-r/",
+  "sourceEdition": {
+    "version": "6.3.2",
+    "doi": "https://doi.org/10.5281/zenodo.24151240",
+    "sourceLabels": [
+      "sec:chained_boats"
+    ]
+  },
+  "sections": [
+    {
+      "id": "held-relation",
+      "url": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/relations/#held-relation"
+    },
+    {
+      "id": "move-boats",
+      "url": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/relations/#move-boats"
+    },
+    {
+      "id": "symmetry",
+      "url": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/relations/#symmetry"
+    },
+    {
+      "id": "physical-bill",
+      "url": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/relations/#physical-bill"
+    }
+  ],
+  "equations": [
+    {
+      "id": "eq-length-relation",
+      "tex": "g=\\lVert q_2-q_1\\rVert^2-L^2\\le0",
+      "url": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/relations/#eq-length-relation"
+    },
+    {
+      "id": "eq-boat-example",
+      "tex": "9+4h^2\\le25\\quad\\Longleftrightarrow\\quad |h|\\le2",
+      "url": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/relations/#eq-boat-example"
+    },
+    {
+      "id": "eq-taut-response",
+      "tex": "g(h)=4h^2,\\qquad g'(0)=0,\\qquad g(h)>0\\;(h\\ne0)",
+      "url": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/relations/#eq-taut-response"
+    },
+    {
+      "id": "eq-relation-increment",
+      "tex": "\\kappa_\\Gamma(S_0\\cup\\{d_{\\rm rel}\\})-\\kappa_\\Gamma(S_0)",
+      "url": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/relations/#eq-relation-increment"
+    }
+  ],
+  "figures": [
+    {
+      "id": "figure-relations",
+      "svg": "assets/figure.svg",
+      "mobileSvg": "assets/figure-mobile.svg",
+      "png": "assets/figure.png",
+      "caption": "The boat positions and Euclidean geometry are supplied. The dashed connector shows separation; it is not a simulation of a physical chain, force or paid resource cost."
+    }
+  ],
+  "exampleData": "assets/example.json",
+  "texSource": "assets/equations.tex",
+  "accessibility": {
+    "math": "Static HTML and MathML with TeX annotations",
+    "figures": "Static SVG, text alternatives and captions",
+    "controls": "Optional labeled native controls with live text output"
+  },
+  "approvedFooterSha256": "688736f67a24c9f57eff45d209bd6d5a44bcecf2a0ec4a42bb896df1b1594dff"
+}

@@ -1,0 +1,63 @@
+{
+  "title": "What fits, and what is realized?",
+  "description": "Affordability restricts the candidates. The realization commitment says something further about which candidate is actual.",
+  "status": "published",
+  "version": "1.0.0",
+  "url": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/realization/",
+  "isPartOf": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/",
+  "position": 4,
+  "previous": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/finite-capacity/",
+  "next": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/relations/",
+  "sourceEdition": {
+    "version": "6.3.2",
+    "doi": "https://doi.org/10.5281/zenodo.24151240",
+    "sourceLabels": [
+      "sec:admissibility_structure",
+      "sec:PLEC",
+      "sec:argmin_locator",
+      "sec:argmin_scope"
+    ]
+  },
+  "sections": [
+    {
+      "id": "two-questions",
+      "url": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/realization/#two-questions"
+    },
+    {
+      "id": "minimum-example",
+      "url": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/realization/#minimum-example"
+    },
+    {
+      "id": "locator",
+      "url": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/realization/#locator"
+    },
+    {
+      "id": "scope",
+      "url": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/realization/#scope"
+    }
+  ],
+  "equations": [
+    {
+      "id": "eq-realization",
+      "tex": "G_{\\mathrm{realized}}\\in\\operatorname*{argmin}_{G\\in\\mathcal A_\\Gamma}\\mathcal E_\\Gamma(G)",
+      "url": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/realization/#eq-realization"
+    }
+  ],
+  "figures": [
+    {
+      "id": "figure-realization",
+      "svg": "assets/figure.svg",
+      "mobileSvg": "assets/figure-mobile.svg",
+      "png": "assets/figure.png",
+      "caption": "Supplied cost examples separate a unique minimum, a tie, and an unattained infimum. These are illustrations of mathematical distinctions, not models of physical realization."
+    }
+  ],
+  "exampleData": "assets/example.json",
+  "texSource": "assets/equations.tex",
+  "accessibility": {
+    "math": "Static HTML and MathML with TeX annotations",
+    "figures": "Static SVG, text alternatives and captions",
+    "controls": "Optional labeled native controls with live text output"
+  },
+  "approvedFooterSha256": "688736f67a24c9f57eff45d209bd6d5a44bcecf2a0ec4a42bb896df1b1594dff"
+}

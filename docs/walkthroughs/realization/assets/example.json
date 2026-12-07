@@ -1,0 +1,61 @@
+{
+  "title": "What fits, and what is realized?",
+  "source": {
+    "version": "6.3.2",
+    "doi": "https://doi.org/10.5281/zenodo.24151240",
+    "labels": [
+      "sec:admissibility_structure",
+      "sec:PLEC",
+      "sec:argmin_locator",
+      "sec:argmin_scope"
+    ]
+  },
+  "scope": "Supplied cost examples separate a unique minimum, a tie, and an unattained infimum. These are illustrations of mathematical distinctions, not models of physical realization.",
+  "defaultValue": "unique",
+  "defaultDescription": "With numerical budget 6, A, B and C fit; D does not. Minimum cost 2 is attained by B.",
+  "values": {
+    "unique": {
+      "costs": [
+        5,
+        2,
+        4,
+        8
+      ],
+      "budget": 6,
+      "admitted": [
+        0,
+        1,
+        2
+      ],
+      "min": 2,
+      "minima": [
+        1
+      ]
+    },
+    "tie": {
+      "costs": [
+        5,
+        2,
+        2,
+        8
+      ],
+      "budget": 6,
+      "admitted": [
+        0,
+        1,
+        2
+      ],
+      "min": 2,
+      "minima": [
+        1,
+        2
+      ]
+    },
+    "open": {
+      "domain": "0 < x < 1",
+      "infimum": 0,
+      "attained": false,
+      "minima": []
+    }
+  }
+}

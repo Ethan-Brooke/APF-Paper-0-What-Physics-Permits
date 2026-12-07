@@ -1,0 +1,16 @@
+{
+  "title": "When does the description apply?",
+  "source": {
+    "version": "6.3.2",
+    "doi": "https://doi.org/10.5281/zenodo.24151240",
+    "labels": [
+      "sec:regime_R_def",
+      "sec:as_r_correspondence",
+      "sec:argmin_scope"
+    ]
+  },
+  "scope": "A reading aid for Paper 0 v6.3.2’s Regime R definition. The selectable cases highlight questions; they do not implement a physical regime classifier.",
+  "defaultValue": "regular",
+  "defaultDescription": "The four questions must be answered on the same physical domain. This checklist does not certify that domain.",
+  "values": null
+}

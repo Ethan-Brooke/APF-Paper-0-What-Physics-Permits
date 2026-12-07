@@ -1,0 +1,20 @@
+{
+  "title": "Two boats, one held relation",
+  "source": {
+    "version": "6.3.2",
+    "doi": "https://doi.org/10.5281/zenodo.24151240",
+    "labels": [
+      "sec:chained_boats"
+    ]
+  },
+  "scope": "The boat positions and Euclidean geometry are supplied. The dashed connector shows separation; it is not a simulation of a physical chain, force or paid resource cost.",
+  "defaultValue": 1,
+  "defaultDescription": "At h = 1.0, squared separation = 13.00; L² = 25. The relation still holds.",
+  "values": {
+    "h": 1,
+    "separationSquared": 13,
+    "limitSquared": 25,
+    "g": -12,
+    "holds": true
+  }
+}

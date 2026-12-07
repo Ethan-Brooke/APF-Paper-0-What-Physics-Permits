@@ -1,0 +1,17 @@
+{
+  "title": "One framework, several physical routes",
+  "source": {
+    "version": "6.3.2",
+    "doi": "https://doi.org/10.5281/zenodo.24151240",
+    "labels": [
+      "prelude_what_derived",
+      "sec:how_to_read",
+      "sec:reading_orders",
+      "sec:status_labels"
+    ]
+  },
+  "scope": "Four questions for reading a physical claim. The diagram is a guide to source consultation, not a proof of any cross-paper implication.",
+  "defaultValue": "map",
+  "defaultDescription": "Paper 0 gives the commitments and reading map. The technical sources carry their own arguments and conditions.",
+  "values": null
+}

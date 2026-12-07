@@ -1,0 +1,15 @@
+{
+  "title": "What makes a distinction physical?",
+  "source": {
+    "version": "6.3.2",
+    "doi": "https://doi.org/10.5281/zenodo.24151240",
+    "labels": [
+      "sec:admissibility_space",
+      "sec:keystone"
+    ]
+  },
+  "scope": "A supplied grouping by continuation profile. The labels are illustrative; no physical separator or enforcement cost has been constructed.",
+  "defaultValue": "original",
+  "defaultDescription": "Four labels are grouped by two supplied continuation profiles: {a, b} and {c, d}.",
+  "values": null
+}

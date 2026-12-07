@@ -1,0 +1,62 @@
+{
+  "title": "From held structure to time and geometry",
+  "description": "Event order, clock readings and geometric distance are distinct constructions. Paper 0 asks how they connect to the same physical support.",
+  "status": "published",
+  "version": "1.0.0",
+  "url": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/time-and-geometry/",
+  "isPartOf": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/",
+  "position": 7,
+  "previous": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/regime-r/",
+  "next": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/into-the-corpus/",
+  "sourceEdition": {
+    "version": "6.3.2",
+    "doi": "https://doi.org/10.5281/zenodo.24151240",
+    "sourceLabels": [
+      "sec:events_and_time",
+      "sec:geom_comparison_continuations",
+      "sec:geom_metric_ladder"
+    ]
+  },
+  "sections": [
+    {
+      "id": "time",
+      "url": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/time-and-geometry/#time"
+    },
+    {
+      "id": "comparison",
+      "url": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/time-and-geometry/#comparison"
+    },
+    {
+      "id": "lengths",
+      "url": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/time-and-geometry/#lengths"
+    },
+    {
+      "id": "physical-route",
+      "url": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/time-and-geometry/#physical-route"
+    }
+  ],
+  "equations": [
+    {
+      "id": "eq-parallelogram",
+      "tex": "\\|u+v\\|^2+\\|u-v\\|^2=2\\|u\\|^2+2\\|v\\|^2",
+      "url": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/time-and-geometry/#eq-parallelogram"
+    }
+  ],
+  "figures": [
+    {
+      "id": "figure-time-and-geometry",
+      "svg": "assets/figure.svg",
+      "mobileSvg": "assets/figure-mobile.svg",
+      "png": "assets/figure.png",
+      "caption": "Supplied Euclidean and taxicab norms on a plane, tested at u=(1,0) and v=(0,1). This illustrates the distinction between a length and an inner-product length; it does not derive physical geometry."
+    }
+  ],
+  "exampleData": "assets/example.json",
+  "texSource": "assets/equations.tex",
+  "accessibility": {
+    "math": "Static HTML and MathML with TeX annotations",
+    "figures": "Static SVG, text alternatives and captions",
+    "controls": "Optional labeled native controls with live text output"
+  },
+  "approvedFooterSha256": "688736f67a24c9f57eff45d209bd6d5a44bcecf2a0ec4a42bb896df1b1594dff"
+}

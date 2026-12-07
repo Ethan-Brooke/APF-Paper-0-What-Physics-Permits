@@ -1,0 +1,27 @@
+{
+  "title": "From held structure to time and geometry",
+  "source": {
+    "version": "6.3.2",
+    "doi": "https://doi.org/10.5281/zenodo.24151240",
+    "labels": [
+      "sec:events_and_time",
+      "sec:geom_comparison_continuations",
+      "sec:geom_metric_ladder"
+    ]
+  },
+  "scope": "Supplied Euclidean and taxicab norms on a plane, tested at u=(1,0) and v=(0,1). This illustrates the distinction between a length and an inner-product length; it does not derive physical geometry.",
+  "defaultValue": "euclidean",
+  "defaultDescription": "Euclidean supplied length, u = (1,0), v = (0,1): parallelogram left side 4, right side 4. This example satisfies the identity.",
+  "values": {
+    "euclidean": {
+      "left": 4,
+      "right": 4,
+      "passes": true
+    },
+    "taxicab": {
+      "left": 8,
+      "right": 4,
+      "passes": false
+    }
+  }
+}

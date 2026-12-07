@@ -125,5 +125,9 @@
   "approvedFooterSha256": "688736f67a24c9f57eff45d209bd6d5a44bcecf2a0ec4a42bb896df1b1594dff",
   "version": "1.0.0",
   "url": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/finite-capacity/",
-  "datePublished": "2026-12-06"
+  "datePublished": "2026-12-06",
+  "isPartOf": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/",
+  "position": 3,
+  "previous": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/shared-support/",
+  "next": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/realization/"
 }

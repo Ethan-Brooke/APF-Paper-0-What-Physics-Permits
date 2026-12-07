@@ -1,0 +1,116 @@
+{
+  "title": "What Physics Permits, one idea at a time.",
+  "description": "Eight connected visual chapters on Paper 0: physical distinctions, joint cost, finite capacity, realization, relations, Regime R, time and geometry, and routes into the corpus.",
+  "url": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/",
+  "version": "1.0.0",
+  "sourceEdition": {
+    "version": "6.3.2",
+    "doi": "https://doi.org/10.5281/zenodo.24151240"
+  },
+  "scope": "Connected entry into Paper 0; not a complete replacement for all technical or sector arguments",
+  "chapters": [
+    {
+      "position": 1,
+      "title": "What makes a distinction physical?",
+      "description": "A description can name a difference. Paper 0 asks what the world must support for that difference to be physical.",
+      "url": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/distinctions/",
+      "machineReadable": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/distinctions/walkthrough.json",
+      "sourceLabels": [
+        "sec:admissibility_space",
+        "sec:keystone"
+      ],
+      "minutes": 5
+    },
+    {
+      "position": 2,
+      "title": "What does it cost to hold things together?",
+      "description": "Two tasks can share the same physical support. Their joint bill must count that support once.",
+      "url": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/shared-support/",
+      "machineReadable": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/shared-support/walkthrough.json",
+      "sourceLabels": [
+        "sec:A1_motivation",
+        "sec:admissibility_structure"
+      ],
+      "minutes": 6
+    },
+    {
+      "position": 3,
+      "title": "What a finite budget actually bounds",
+      "description": "A uniform positive increment bounds a support-novel chain. Positive costs alone do not.",
+      "url": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/finite-capacity/",
+      "machineReadable": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/finite-capacity/walkthrough.json",
+      "sourceLabels": [
+        "sec:A1_motivation",
+        "sec:A1_countermodel",
+        "sec:MD"
+      ],
+      "minutes": 8
+    },
+    {
+      "position": 4,
+      "title": "What fits, and what is realized?",
+      "description": "Affordability restricts the candidates. The realization commitment says something further about which candidate is actual.",
+      "url": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/realization/",
+      "machineReadable": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/realization/walkthrough.json",
+      "sourceLabels": [
+        "sec:admissibility_structure",
+        "sec:PLEC",
+        "sec:argmin_locator",
+        "sec:argmin_scope"
+      ],
+      "minutes": 6
+    },
+    {
+      "position": 5,
+      "title": "Two boats, one held relation",
+      "description": "Common motion, differential motion and physical cost are different questions. The paper’s two-boats example makes the differences visible.",
+      "url": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/relations/",
+      "machineReadable": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/relations/walkthrough.json",
+      "sourceLabels": [
+        "sec:chained_boats"
+      ],
+      "minutes": 6
+    },
+    {
+      "position": 6,
+      "title": "When does the description apply?",
+      "description": "A variational description needs a domain where its questions are well posed. Paper 0 calls this Regime R.",
+      "url": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/regime-r/",
+      "machineReadable": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/regime-r/walkthrough.json",
+      "sourceLabels": [
+        "sec:regime_R_def",
+        "sec:as_r_correspondence",
+        "sec:argmin_scope"
+      ],
+      "minutes": 5
+    },
+    {
+      "position": 7,
+      "title": "From held structure to time and geometry",
+      "description": "Event order, clock readings and geometric distance are distinct constructions. Paper 0 asks how they connect to the same physical support.",
+      "url": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/time-and-geometry/",
+      "machineReadable": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/time-and-geometry/walkthrough.json",
+      "sourceLabels": [
+        "sec:events_and_time",
+        "sec:geom_comparison_continuations",
+        "sec:geom_metric_ladder"
+      ],
+      "minutes": 7
+    },
+    {
+      "position": 8,
+      "title": "One framework, several physical routes",
+      "description": "Paper 0 is the connecting account. The detailed arguments live in the technical papers, with different premises and different kinds of evidence.",
+      "url": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/into-the-corpus/",
+      "machineReadable": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/into-the-corpus/walkthrough.json",
+      "sourceLabels": [
+        "prelude_what_derived",
+        "sec:how_to_read",
+        "sec:reading_orders",
+        "sec:status_labels"
+      ],
+      "minutes": 6
+    }
+  ],
+  "approvedFooterSha256": "688736f67a24c9f57eff45d209bd6d5a44bcecf2a0ec4a42bb896df1b1594dff"
+}

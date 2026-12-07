@@ -1,0 +1,22 @@
+{
+  "title": "What does it cost to hold things together?",
+  "source": {
+    "version": "6.3.2",
+    "doi": "https://doi.org/10.5281/zenodo.24151240",
+    "labels": [
+      "sec:A1_motivation",
+      "sec:admissibility_structure"
+    ]
+  },
+  "scope": "The supplied joint implementation shares one setup. Separate task bills duplicate it. This picture does not establish an optimal physical protocol.",
+  "defaultValue": 4,
+  "defaultDescription": "Shared setup 4; A alone 6; B alone 7; together 9. Adding the two separate bills gives 13, counting 4 units of setup twice.",
+  "values": {
+    "shared": 4,
+    "A": 6,
+    "B": 7,
+    "joint": 9,
+    "separate": 13,
+    "saved": 4
+  }
+}
