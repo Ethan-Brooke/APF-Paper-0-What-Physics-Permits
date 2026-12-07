@@ -2,7 +2,13 @@
   "title": "From held structure to time and geometry",
   "description": "Event order, clock readings and geometric distance are distinct constructions. Paper 0 asks how they connect to the same physical support.",
   "status": "published",
-  "version": "1.0.0",
+  "version": "1.1.0",
+  "connection": {
+    "opening": "Think again of the mark from the opening chapter. Describing it as a record adds questions about what occurred and what the mark records. Comparing it with something elsewhere adds questions about carrying identity and establishing correspondence. Assigning a time or distance adds still more structure. The earlier chapters explain why those additions deserve attention. They must keep the physical task, whole support and regime conditions visible. This chapter follows the proposed route toward time and geometry while distinguishing the successive objects involved.",
+    "takeaway": "The opening question has now grown into a programme: what can be physically distinguished, held, continued, compared and recorded, and under which conditions can those structures be represented as familiar physics? The figures have illustrated several steps in that enquiry, but the full arguments belong to their technical sources. The final chapter gathers the route we have followed and points to the papers that take each branch further.",
+    "nextQuestion": "Put the chapters together, then choose a technical route with a clear idea of what its argument must establish.",
+    "nextDestination": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/into-the-corpus/"
+  },
   "url": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/time-and-geometry/",
   "isPartOf": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/",
   "position": 7,
@@ -19,6 +25,10 @@
   },
   "sections": [
     {
+      "id": "why-this-chapter",
+      "url": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/time-and-geometry/#why-this-chapter"
+    },
+    {
       "id": "time",
       "url": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/time-and-geometry/#time"
     },
@@ -33,6 +43,10 @@
     {
       "id": "physical-route",
       "url": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/time-and-geometry/#physical-route"
+    },
+    {
+      "id": "what-we-carry-forward",
+      "url": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/time-and-geometry/#what-we-carry-forward"
     }
   ],
   "equations": [

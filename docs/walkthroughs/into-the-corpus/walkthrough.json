@@ -2,7 +2,13 @@
   "title": "One framework, several physical routes",
   "description": "Paper 0 is the connecting account. The detailed arguments live in the technical papers, with different premises and different kinds of evidence.",
   "status": "published",
-  "version": "1.0.0",
+  "version": "1.1.0",
+  "connection": {
+    "opening": "We started with one physically meaningful difference and asked what supports it. We then followed the joint account, its finite-capacity restrictions, the realization commitment, and the conditions for richer representations. These are the questions that connect the guide’s pictures. The route table below shows where the technical papers take them. Choose a branch by the physical question you want answered, and carry the earlier distinctions into that reading: original object and representation, joint cost and individual bill, availability and occurrence, theorem and physical application.",
+    "takeaway": "Paper 0 asks us to account for the physical distinctions a description assumes. The first chapters made that question concrete: a distinction has a continuation meaning, a family has a joint resource account, and finite capacity constrains that account. A uniform support-novel floor then gives a particular counting result. The realization commitment addresses a further question about what is actual. The boats showed why a geometric constraint, a disturbance and a resource cost must be distinguished. Regime R made the applicability conditions explicit. Time and geometry then showed how much more is involved in moving from held structure to a physical history or metric description. What joins these ideas is the requirement to preserve the physical meaning of the objects as the account becomes richer. The chapters form a reading argument, not a claim that each illustration proves the next chapter or that the entire programme follows from a budget inequality. Paper 0’s starting commitments and each branch’s additional premises remain part of the account. The next useful reading is Paper 1, The Enforceability of Distinction . It takes the opening question into the technical account of the original tasks and support. Keep Paper 10 nearby for continuation language, and use Paper 13 when you need to trace a definition or dependency across the series. From there, the quantum, geometric and observable routes above become specific investigations.",
+    "nextQuestion": "Begin Paper 1 with the guide’s first question in hand: what exactly is the enforceable distinction, and what original physical support does the argument retain?",
+    "nextDestination": "https://admissibilityphysics.com/papers/paper-1/"
+  },
   "url": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/into-the-corpus/",
   "isPartOf": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/",
   "position": 8,
@@ -20,6 +26,10 @@
   },
   "sections": [
     {
+      "id": "why-this-chapter",
+      "url": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/into-the-corpus/#why-this-chapter"
+    },
+    {
       "id": "map",
       "url": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/into-the-corpus/#map"
     },
@@ -32,8 +42,8 @@
       "url": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/into-the-corpus/#evidence"
     },
     {
-      "id": "continue-reading",
-      "url": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/into-the-corpus/#continue-reading"
+      "id": "what-we-carry-forward",
+      "url": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/into-the-corpus/#what-we-carry-forward"
     }
   ],
   "equations": [],

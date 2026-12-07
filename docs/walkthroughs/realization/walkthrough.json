@@ -2,7 +2,13 @@
   "title": "What fits, and what is realized?",
   "description": "Affordability restricts the candidates. The realization commitment says something further about which candidate is actual.",
   "status": "published",
-  "version": "1.0.0",
+  "version": "1.1.0",
+  "connection": {
+    "opening": "A capacity restriction helps say which candidates fit the account. The preceding chapter showed how a further floor condition can bound one kind of chain. Neither step, by itself, identifies an actual configuration. This is the point where Paper 0’s proposal adds minimum-cost realization. Keep the earlier account in view: the candidates and their total costs must be the original physical ones. The following examples isolate the mathematical meanings of minimum, tie and unattained infimum so that the physical statement can be read accurately.",
+    "takeaway": "Paper 0’s Principle of Least Enforcement Cost combines the admissibility restrictions with the realization commitment. The cost minimum locates realization in that account; it does not supply a search procedure or turn every possible output into an actual record. We have used fairly abstract words—candidate, constraint, support and cost. Before asking when the variational description is well posed, it helps to put those words back into a concrete relation. The two boats provide that worked pause in the argument.",
+    "nextQuestion": "Use the boats to distinguish a permitted configuration, a disturbance of a relation, and the separate question of what maintaining that relation costs.",
+    "nextDestination": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/relations/"
+  },
   "url": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/realization/",
   "isPartOf": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/",
   "position": 4,
@@ -20,6 +26,10 @@
   },
   "sections": [
     {
+      "id": "why-this-chapter",
+      "url": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/realization/#why-this-chapter"
+    },
+    {
       "id": "two-questions",
       "url": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/realization/#two-questions"
     },
@@ -34,6 +44,10 @@
     {
       "id": "scope",
       "url": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/realization/#scope"
+    },
+    {
+      "id": "what-we-carry-forward",
+      "url": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/realization/#what-we-carry-forward"
     }
   ],
   "equations": [

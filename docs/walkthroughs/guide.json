@@ -2,7 +2,9 @@
   "title": "What Physics Permits, one idea at a time.",
   "description": "Eight connected visual chapters on Paper 0: physical distinctions, joint cost, finite capacity, realization, relations, Regime R, time and geometry, and routes into the corpus.",
   "url": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/",
-  "version": "1.0.0",
+  "version": "1.1.0",
+  "introduction": "One question carried through the guide. Think of a mark that remains distinguishable from the surface around it. A physical account needs to say what difference is held, what supports it, and which conditions that support must meet. If the mark is to count as a record, we also need an account of what occurred and what it records. Paper 0 begins with this kind of question before taking a state space, a clock or a geometric background for granted. Its proposal is that physical description should remain accountable to the distinctions a finite physical setting can sustain. The chapters below follow that proposal through progressively richer questions. First we ask what a distinction means and how several tasks share support. Then we ask what finite capacity constrains, and why realization requires a further commitment. The boats give those abstract words a concrete setting. Regime R asks when the description remains well posed. Time and geometry ask how the resulting structures could support the richer language of physics. Keep the same physical task in view as the mathematics changes. That is the thread through the guide. Some steps introduce adopted commitments, some show consequences under stated conditions, and some point to physical connections still requiring their own arguments. The examples make those roles visible. You can read straight through from chapter 1. If you enter at a particular visual, its opening explains where the question came from and its conclusion explains why the next chapter follows.",
+  "conclusion": "From a distinction to a physical account. The guide’s common question is what must remain true as we move from a physically meaningful difference to a joint resource account, a constrained domain, a realization claim and a richer representation. The point of connecting the chapters is to make those transitions explicit. The final chapter draws the argument together and opens the technical routes. Continue into Paper 1 for the original enforceability question, use Papers 10 and 13 to follow language and dependencies, or choose a branch once its required conditions are clear. Read the guide’s conclusion → Continue into Paper 1 →",
   "sourceEdition": {
     "version": "6.3.2",
     "doi": "https://doi.org/10.5281/zenodo.24151240"
@@ -13,30 +15,48 @@
       "position": 1,
       "title": "What makes a distinction physical?",
       "description": "A description can name a difference. Paper 0 asks what the world must support for that difference to be physical.",
+      "connection": {
+        "opening": "Think of a mark on a surface that is meant to remain distinguishable from its surroundings. To describe it physically, we need more than the word “mark.” We need to say which difference is held, in what setting, and what can happen to it under the conditions being considered. Keep that question in mind throughout the guide. Paper 0 begins here because the later language of states, costs and outcomes already presupposes that we know what counts as a physical difference. This chapter introduces that starting point; the next will ask how its support is accounted for.",
+        "takeaway": "We have identified the object of the enquiry: a distinction tied to what a physical setting can support and continue. Its meaning must survive a faithful change of description. We have not yet priced it, counted it, or said that a particular observation occurs. The next step follows from the word “support.” A mark can share a surface with other marks; more generally, several physical tasks can depend on some of the same resources. Their account has to keep that sharing visible.",
+        "nextQuestion": "Follow the distinction into a family of tasks and see why their joint bill can differ from the sum of separate bills.",
+        "nextDestination": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/shared-support/"
+      },
       "url": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/distinctions/",
       "machineReadable": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/distinctions/walkthrough.json",
       "sourceLabels": [
         "sec:admissibility_space",
         "sec:keystone"
       ],
-      "minutes": 5
+      "minutes": 7
     },
     {
       "position": 2,
       "title": "What does it cost to hold things together?",
       "description": "Two tasks can share the same physical support. Their joint bill must count that support once.",
+      "connection": {
+        "opening": "The first chapter asked which differences have physical meaning. Now suppose several such tasks are being considered together. Their support may overlap, so the question becomes what the whole arrangement requires. For the running example of marks on a surface, the surface is part of the setting they share. The bar chart below uses a simpler, stipulated setup cost to make the accounting issue visible. It is a lesson about how to form the question before applying a physical budget.",
+        "takeaway": "We now have two distinctions to carry forward. A family’s joint cost retains shared support, and its infimum is different from the bill of a particular implementation. These prevent the budget picture from becoming a count of labels with arbitrary prices attached. We can now ask the counting question precisely: if a chain keeps adding genuinely new support requirements, how long can it remain affordable? The answer needs a condition on the increments as well as a ceiling on the total.",
+        "nextQuestion": "Apply finite capacity to the joint account, then see why a uniform positive marginal floor is needed to obtain the chain bound.",
+        "nextDestination": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/finite-capacity/"
+      },
       "url": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/shared-support/",
       "machineReadable": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/shared-support/walkthrough.json",
       "sourceLabels": [
         "sec:A1_motivation",
         "sec:admissibility_structure"
       ],
-      "minutes": 6
+      "minutes": 8
     },
     {
       "position": 3,
       "title": "What a finite budget actually bounds",
       "description": "A uniform positive increment bounds a support-novel chain. Positive costs alone do not.",
+      "connection": {
+        "opening": "We began with a physically meaningful distinction, then asked how a family of tasks shares support. This chapter places that joint account under a finite capacity limit. Its question is narrower than “how many things exist?”: how many admitted, support-novel additions can a particular chain contain? The two figures belong together. The first shows what a uniform minimum increment makes possible; the second shows why positivity alone cannot do the same work. Read them as a comparison of the premises behind a count.",
+        "takeaway": "The result constrains a chain under its stated conditions. It keeps the joint valuation from the previous chapter and accumulates lower bounds on changes in that valuation. This is why shared support and genuine novelty mattered before the first bar was drawn. But a bound still leaves a different physical question unanswered. Even when we have identified an admissible domain, which configuration is realized? The next chapter introduces the additional commitment Paper 0 uses to address that question.",
+        "nextQuestion": "Move from the limits on an admitted chain to the distinction between admissibility and actual realization.",
+        "nextDestination": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/realization/"
+      },
       "url": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/finite-capacity/",
       "machineReadable": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/finite-capacity/walkthrough.json",
       "sourceLabels": [
@@ -44,12 +64,18 @@
         "sec:A1_countermodel",
         "sec:MD"
       ],
-      "minutes": 8
+      "minutes": 10
     },
     {
       "position": 4,
       "title": "What fits, and what is realized?",
       "description": "Affordability restricts the candidates. The realization commitment says something further about which candidate is actual.",
+      "connection": {
+        "opening": "A capacity restriction helps say which candidates fit the account. The preceding chapter showed how a further floor condition can bound one kind of chain. Neither step, by itself, identifies an actual configuration. This is the point where Paper 0’s proposal adds minimum-cost realization. Keep the earlier account in view: the candidates and their total costs must be the original physical ones. The following examples isolate the mathematical meanings of minimum, tie and unattained infimum so that the physical statement can be read accurately.",
+        "takeaway": "Paper 0’s Principle of Least Enforcement Cost combines the admissibility restrictions with the realization commitment. The cost minimum locates realization in that account; it does not supply a search procedure or turn every possible output into an actual record. We have used fairly abstract words—candidate, constraint, support and cost. Before asking when the variational description is well posed, it helps to put those words back into a concrete relation. The two boats provide that worked pause in the argument.",
+        "nextQuestion": "Use the boats to distinguish a permitted configuration, a disturbance of a relation, and the separate question of what maintaining that relation costs.",
+        "nextDestination": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/relations/"
+      },
       "url": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/realization/",
       "machineReadable": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/realization/walkthrough.json",
       "sourceLabels": [
@@ -58,23 +84,35 @@
         "sec:argmin_locator",
         "sec:argmin_scope"
       ],
-      "minutes": 6
+      "minutes": 8
     },
     {
       "position": 5,
       "title": "Two boats, one held relation",
       "description": "Common motion, differential motion and physical cost are different questions. The paper’s two-boats example makes the differences visible.",
+      "connection": {
+        "opening": "The preceding chapters gave us physical distinctions, joint support, capacity and realization. The boats bring several of those ideas into one visible example. Their separation is the relation of interest, and the available chain length supplies a geometric constraint. This example works backward from geometry that we already know how to draw. That lets us inspect what the constraint says, then ask what would be required to connect it to the physical resource account. Watch where the picture answers a question and where another piece of the account is still needed.",
+        "takeaway": "The boats tie the earlier vocabulary together. The task concerns a relation, its permitted configurations depend on the stated support, and the response to a disturbance is not yet the resource bill. Changing the chain length can change the permitted set without changing the boat positions. We should therefore ask the same question of a more general description: which conditions must stay in place for its comparisons and minimum to remain meaningful? That is the reason for introducing Regime R next.",
+        "nextQuestion": "Turn the concrete boundary in the boats example into questions about the domain of a variational description.",
+        "nextDestination": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/regime-r/"
+      },
       "url": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/relations/",
       "machineReadable": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/relations/walkthrough.json",
       "sourceLabels": [
         "sec:chained_boats"
       ],
-      "minutes": 6
+      "minutes": 8
     },
     {
       "position": 6,
       "title": "When does the description apply?",
       "description": "A variational description needs a domain where its questions are well posed. Paper 0 calls this Regime R.",
+      "connection": {
+        "opening": "The boats showed that a change of support can change the relation’s permitted configurations. The minimum examples showed that a change of domain or costs can change whether a minimizer exists or is unique. Regime R gathers the corresponding applicability questions for Paper 0’s variational description. We are now examining the description itself: does it still have the variation, cost resolution, locality and controlled minimum it needs? Keeping these conditions explicit lets the next chapter ask how a richer representation can be justified.",
+        "takeaway": "We now have a way to ask both what an account describes and where it applies. Its physical domain, resource valuation and mathematical regularity must remain connected when we pass to a new description. Time and geometry make that demand especially clear. An ordered list of states can look like a history, and a cost function can look like a distance. The next chapter examines the extra steps needed before those appearances carry the intended physical meaning.",
+        "nextQuestion": "Follow the regime question into two major reconstruction targets: physical time and geometric comparison.",
+        "nextDestination": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/time-and-geometry/"
+      },
       "url": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/regime-r/",
       "machineReadable": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/regime-r/walkthrough.json",
       "sourceLabels": [
@@ -82,12 +120,18 @@
         "sec:as_r_correspondence",
         "sec:argmin_scope"
       ],
-      "minutes": 5
+      "minutes": 7
     },
     {
       "position": 7,
       "title": "From held structure to time and geometry",
       "description": "Event order, clock readings and geometric distance are distinct constructions. Paper 0 asks how they connect to the same physical support.",
+      "connection": {
+        "opening": "Think again of the mark from the opening chapter. Describing it as a record adds questions about what occurred and what the mark records. Comparing it with something elsewhere adds questions about carrying identity and establishing correspondence. Assigning a time or distance adds still more structure. The earlier chapters explain why those additions deserve attention. They must keep the physical task, whole support and regime conditions visible. This chapter follows the proposed route toward time and geometry while distinguishing the successive objects involved.",
+        "takeaway": "The opening question has now grown into a programme: what can be physically distinguished, held, continued, compared and recorded, and under which conditions can those structures be represented as familiar physics? The figures have illustrated several steps in that enquiry, but the full arguments belong to their technical sources. The final chapter gathers the route we have followed and points to the papers that take each branch further.",
+        "nextQuestion": "Put the chapters together, then choose a technical route with a clear idea of what its argument must establish.",
+        "nextDestination": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/into-the-corpus/"
+      },
       "url": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/time-and-geometry/",
       "machineReadable": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/time-and-geometry/walkthrough.json",
       "sourceLabels": [
@@ -95,12 +139,18 @@
         "sec:geom_comparison_continuations",
         "sec:geom_metric_ladder"
       ],
-      "minutes": 7
+      "minutes": 9
     },
     {
       "position": 8,
       "title": "One framework, several physical routes",
       "description": "Paper 0 is the connecting account. The detailed arguments live in the technical papers, with different premises and different kinds of evidence.",
+      "connection": {
+        "opening": "We started with one physically meaningful difference and asked what supports it. We then followed the joint account, its finite-capacity restrictions, the realization commitment, and the conditions for richer representations. These are the questions that connect the guide’s pictures. The route table below shows where the technical papers take them. Choose a branch by the physical question you want answered, and carry the earlier distinctions into that reading: original object and representation, joint cost and individual bill, availability and occurrence, theorem and physical application.",
+        "takeaway": "Paper 0 asks us to account for the physical distinctions a description assumes. The first chapters made that question concrete: a distinction has a continuation meaning, a family has a joint resource account, and finite capacity constrains that account. A uniform support-novel floor then gives a particular counting result. The realization commitment addresses a further question about what is actual. The boats showed why a geometric constraint, a disturbance and a resource cost must be distinguished. Regime R made the applicability conditions explicit. Time and geometry then showed how much more is involved in moving from held structure to a physical history or metric description. What joins these ideas is the requirement to preserve the physical meaning of the objects as the account becomes richer. The chapters form a reading argument, not a claim that each illustration proves the next chapter or that the entire programme follows from a budget inequality. Paper 0’s starting commitments and each branch’s additional premises remain part of the account. The next useful reading is Paper 1, The Enforceability of Distinction . It takes the opening question into the technical account of the original tasks and support. Keep Paper 10 nearby for continuation language, and use Paper 13 when you need to trace a definition or dependency across the series. From there, the quantum, geometric and observable routes above become specific investigations.",
+        "nextQuestion": "Begin Paper 1 with the guide’s first question in hand: what exactly is the enforceable distinction, and what original physical support does the argument retain?",
+        "nextDestination": "https://admissibilityphysics.com/papers/paper-1/"
+      },
       "url": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/into-the-corpus/",
       "machineReadable": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/into-the-corpus/walkthrough.json",
       "sourceLabels": [
@@ -109,7 +159,7 @@
         "sec:reading_orders",
         "sec:status_labels"
       ],
-      "minutes": 6
+      "minutes": 8
     }
   ],
   "approvedFooterSha256": "688736f67a24c9f57eff45d209bd6d5a44bcecf2a0ec4a42bb896df1b1594dff"

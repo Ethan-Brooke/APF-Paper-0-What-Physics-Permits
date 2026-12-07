@@ -2,7 +2,13 @@
   "title": "When does the description apply?",
   "description": "A variational description needs a domain where its questions are well posed. Paper 0 calls this Regime R.",
   "status": "published",
-  "version": "1.0.0",
+  "version": "1.1.0",
+  "connection": {
+    "opening": "The boats showed that a change of support can change the relation’s permitted configurations. The minimum examples showed that a change of domain or costs can change whether a minimizer exists or is unique. Regime R gathers the corresponding applicability questions for Paper 0’s variational description. We are now examining the description itself: does it still have the variation, cost resolution, locality and controlled minimum it needs? Keeping these conditions explicit lets the next chapter ask how a richer representation can be justified.",
+    "takeaway": "We now have a way to ask both what an account describes and where it applies. Its physical domain, resource valuation and mathematical regularity must remain connected when we pass to a new description. Time and geometry make that demand especially clear. An ordered list of states can look like a history, and a cost function can look like a distance. The next chapter examines the extra steps needed before those appearances carry the intended physical meaning.",
+    "nextQuestion": "Follow the regime question into two major reconstruction targets: physical time and geometric comparison.",
+    "nextDestination": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/time-and-geometry/"
+  },
   "url": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/regime-r/",
   "isPartOf": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/",
   "position": 6,
@@ -19,6 +25,10 @@
   },
   "sections": [
     {
+      "id": "why-this-chapter",
+      "url": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/regime-r/#why-this-chapter"
+    },
+    {
       "id": "domain",
       "url": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/regime-r/#domain"
     },
@@ -29,6 +39,10 @@
     {
       "id": "boundaries",
       "url": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/regime-r/#boundaries"
+    },
+    {
+      "id": "what-we-carry-forward",
+      "url": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/regime-r/#what-we-carry-forward"
     }
   ],
   "equations": [

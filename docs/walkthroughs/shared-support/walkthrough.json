@@ -2,7 +2,13 @@
   "title": "What does it cost to hold things together?",
   "description": "Two tasks can share the same physical support. Their joint bill must count that support once.",
   "status": "published",
-  "version": "1.0.0",
+  "version": "1.1.0",
+  "connection": {
+    "opening": "The first chapter asked which differences have physical meaning. Now suppose several such tasks are being considered together. Their support may overlap, so the question becomes what the whole arrangement requires. For the running example of marks on a surface, the surface is part of the setting they share. The bar chart below uses a simpler, stipulated setup cost to make the accounting issue visible. It is a lesson about how to form the question before applying a physical budget.",
+    "takeaway": "We now have two distinctions to carry forward. A family’s joint cost retains shared support, and its infimum is different from the bill of a particular implementation. These prevent the budget picture from becoming a count of labels with arbitrary prices attached. We can now ask the counting question precisely: if a chain keeps adding genuinely new support requirements, how long can it remain affordable? The answer needs a condition on the increments as well as a ceiling on the total.",
+    "nextQuestion": "Apply finite capacity to the joint account, then see why a uniform positive marginal floor is needed to obtain the chain bound.",
+    "nextDestination": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/finite-capacity/"
+  },
   "url": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/shared-support/",
   "isPartOf": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/",
   "position": 2,
@@ -18,6 +24,10 @@
   },
   "sections": [
     {
+      "id": "why-this-chapter",
+      "url": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/shared-support/#why-this-chapter"
+    },
+    {
       "id": "whole-task",
       "url": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/shared-support/#whole-task"
     },
@@ -28,6 +38,10 @@
     {
       "id": "infimum",
       "url": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/shared-support/#infimum"
+    },
+    {
+      "id": "what-we-carry-forward",
+      "url": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/shared-support/#what-we-carry-forward"
     }
   ],
   "equations": [

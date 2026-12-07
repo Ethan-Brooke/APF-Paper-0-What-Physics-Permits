@@ -2,7 +2,13 @@
   "title": "Two boats, one held relation",
   "description": "Common motion, differential motion and physical cost are different questions. The paper’s two-boats example makes the differences visible.",
   "status": "published",
-  "version": "1.0.0",
+  "version": "1.1.0",
+  "connection": {
+    "opening": "The preceding chapters gave us physical distinctions, joint support, capacity and realization. The boats bring several of those ideas into one visible example. Their separation is the relation of interest, and the available chain length supplies a geometric constraint. This example works backward from geometry that we already know how to draw. That lets us inspect what the constraint says, then ask what would be required to connect it to the physical resource account. Watch where the picture answers a question and where another piece of the account is still needed.",
+    "takeaway": "The boats tie the earlier vocabulary together. The task concerns a relation, its permitted configurations depend on the stated support, and the response to a disturbance is not yet the resource bill. Changing the chain length can change the permitted set without changing the boat positions. We should therefore ask the same question of a more general description: which conditions must stay in place for its comparisons and minimum to remain meaningful? That is the reason for introducing Regime R next.",
+    "nextQuestion": "Turn the concrete boundary in the boats example into questions about the domain of a variational description.",
+    "nextDestination": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/regime-r/"
+  },
   "url": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/relations/",
   "isPartOf": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/",
   "position": 5,
@@ -16,6 +22,10 @@
     ]
   },
   "sections": [
+    {
+      "id": "why-this-chapter",
+      "url": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/relations/#why-this-chapter"
+    },
     {
       "id": "held-relation",
       "url": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/relations/#held-relation"
@@ -31,6 +41,10 @@
     {
       "id": "physical-bill",
       "url": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/relations/#physical-bill"
+    },
+    {
+      "id": "what-we-carry-forward",
+      "url": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/relations/#what-we-carry-forward"
     }
   ],
   "equations": [

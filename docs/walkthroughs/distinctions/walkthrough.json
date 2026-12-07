@@ -2,7 +2,13 @@
   "title": "What makes a distinction physical?",
   "description": "A description can name a difference. Paper 0 asks what the world must support for that difference to be physical.",
   "status": "published",
-  "version": "1.0.0",
+  "version": "1.1.0",
+  "connection": {
+    "opening": "Think of a mark on a surface that is meant to remain distinguishable from its surroundings. To describe it physically, we need more than the word “mark.” We need to say which difference is held, in what setting, and what can happen to it under the conditions being considered. Keep that question in mind throughout the guide. Paper 0 begins here because the later language of states, costs and outcomes already presupposes that we know what counts as a physical difference. This chapter introduces that starting point; the next will ask how its support is accounted for.",
+    "takeaway": "We have identified the object of the enquiry: a distinction tied to what a physical setting can support and continue. Its meaning must survive a faithful change of description. We have not yet priced it, counted it, or said that a particular observation occurs. The next step follows from the word “support.” A mark can share a surface with other marks; more generally, several physical tasks can depend on some of the same resources. Their account has to keep that sharing visible.",
+    "nextQuestion": "Follow the distinction into a family of tasks and see why their joint bill can differ from the sum of separate bills.",
+    "nextDestination": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/shared-support/"
+  },
   "url": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/distinctions/",
   "isPartOf": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/",
   "position": 1,
@@ -18,6 +24,10 @@
   },
   "sections": [
     {
+      "id": "why-this-chapter",
+      "url": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/distinctions/#why-this-chapter"
+    },
+    {
       "id": "the-question",
       "url": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/distinctions/#the-question"
     },
@@ -30,8 +40,8 @@
       "url": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/distinctions/#continuation"
     },
     {
-      "id": "next-question",
-      "url": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/distinctions/#next-question"
+      "id": "what-we-carry-forward",
+      "url": "https://ethan-brooke.github.io/APF-Paper-0-What-Physics-Permits/walkthroughs/distinctions/#what-we-carry-forward"
     }
   ],
   "equations": [
